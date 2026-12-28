@@ -1,1 +1,1 @@
-{"qr":{"enabled":true,"image":"qr.jpg","title":"加入交流群"},"version":"3.0.5","code":"code-3.0.5.tar.gz","sha256":"58da6e5cf25f1345da3cd1a39c474d7bccea4907b176c009ef9e0df7d8957cec","notes":"3.0.5：根治服务打不开——worker失败不再回退主线程（宁可漏扫一轮绝不卡死），并记录失败原因"}
+{"qr":{"enabled":true,"image":"qr.png","title":"加入交流群"},"version":"3.0.5","code":"code-3.0.5.tar.gz","sha256":"58da6e5cf25f1345da3cd1a39c474d7bccea4907b176c009ef9e0df7d8957cec","notes":"3.0.5：根治服务打不开——worker失败不再回退主线程（宁可漏扫一轮绝不卡死），并记录失败原因"}
